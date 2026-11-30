@@ -158,6 +158,7 @@
 <p align="left">
   <a href="https://linkedin.com/in/mohamed-dubbe-664454181"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/MHMQ001"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://wa.me/252906144739"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
 
 <p align="center"><i>"Code with vibes, ship with purpose." ⚡</i></p>
