@@ -83,6 +83,29 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="180" align="center">
+      <img src="assets/yoolbot-logo.svg" alt="YoolBot logo" width="160" />
+    </td>
+    <td>
+      <h3>YoolBot 🤖📈</h3>
+      <b>Smart-money copy-trading bot</b> — finds winning wallets and follows their moves (runs in paper mode).<br><br>
+      🔎 <b>Smart wallet finder</b> — collects wallets & spots early buyers automatically<br>
+      📋 <b>Copy list</b> — keeps the best wallets to follow, updated by the finder<br>
+      🧠 <b>Decision engine</b> — decides which moves to copy, with configurable settings<br>
+      📊 <b>Live dashboard</b> — control the bot & watch results in real time<br>
+      📱 <b>Phone access</b> — secure PWA over Tailscale with QR setup & PIN<br>
+      💻 <b>One-click desktop app</b> — packaged as YoolBot.exe, data synced to Supabase<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailscale-242424?style=flat&logo=tailscale&logoColor=white" />
+      <img src="https://img.shields.io/badge/code-private-lightgrey?style=flat&logo=lock" />
+    </td>
+  </tr>
+</table>
+
 ### 🚀 Projects
 
 | Project | What it does | Stack | Code |
@@ -91,7 +114,7 @@
 | 🛍️ **BeautySom** | Beauty e-commerce app — POS, shop sales, staff accounts, virtual try-on & skin report | Flutter · Dart | 🔒 Private |
 | 💳 **BeautySom Payment Admin** | Payments admin dashboard for BeautySom | Flutter · Dart | 🔒 Private |
 | 💬 **MXCHAT** | Multi-model AI chat platform (Android + Web) | Flutter · FastAPI · Supabase | 🔒 Private |
-| 🤖 **yoolbot** | AI bot | Python | 🔒 Private |
+| 🤖 **YoolBot** | Smart-money copy-trading bot with live dashboard & phone app | Python · Supabase | 🔒 Private |
 | 📈 **AI-Trading-Bot** | AI-assisted trading bot | Python | 🔒 Private |
 
 <sub>🔒 Private projects are closed-source — demos available on request.</sub>
