@@ -15,10 +15,13 @@
 
 <table>
   <tr>
-    <td width="180" align="center">
+    <td width="180" align="center" valign="top">
       <img src="assets/photo_2026-11-29_20-50-48.jpg" alt="BeautySom logo" width="160" />
+      <br><br>
+      <img src="assets/photo_2026-11-29_22-01-52.jpg" alt="BeautySom app home screen" width="160" />
+      <br><sub>Home screen</sub>
     </td>
-    <td>
+    <td valign="top">
       <h3>BeautySom 🛍️</h3>
       <b>Somali-first beauty e-commerce platform</b> — my biggest project, built end-to-end.<br><br>
       📱 <b>Customer app</b> — browse, order & track beauty products<br>
