@@ -41,10 +41,13 @@
 
 <table>
   <tr>
-    <td width="180" align="center">
+    <td width="180" align="center" valign="top">
       <img src="assets/photo_2026-11-29_20-53-10.jpg" alt="MXCHAT logo" width="160" />
+      <br><br>
+      <img src="assets/1796022365578_image.png" alt="MXCHAT app chat screen" width="160" />
+      <br><sub>Chat screen</sub>
     </td>
-    <td>
+    <td valign="top">
       <h3>MXCHAT 🤖💬</h3>
       <b>Multi-model AI chat platform for Android & Web</b> — my second major app.<br><br>
       🧠 <b>Many AI models in one app</b> — powered by OpenRouter<br>
