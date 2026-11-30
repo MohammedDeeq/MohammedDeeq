@@ -7,11 +7,22 @@
 
 ### 🧠 About me
 - 🎧 I build in **flow** — describe the vibe, ship the product, iterate with AI
-- 🛍️ Building **BeautySom** — beauty e-commerce app with POS, staff accounts, payments & skin reports
-- 💬 Building **mxchat** — a chat app in Flutter/Dart
-- 🤖 Building **yoolbot** — AI bot experiments
+- 🛠️ I ship real products for real businesses in Somalia — e-commerce, chat, repair tools and bots
 - 📊 Learning Data Science & Machine Learning
 - 💬 Ask me about **Flutter, full-stack apps, AI-assisted development**
+
+### 🚀 Projects
+
+| Project | What it does | Stack | Code |
+|---|---|---|---|
+| 🔧 **[Mofixtool](https://github.com/MohammedDeeq/mofixtool)** | Phone-shop repair & diagnostics desktop app — device detection, hardware tests, safe firmware flashing, encrypted backups, ticket management | Python · PySide6 · SQLite | 🌍 Open source |
+| 🛍️ **BeautySom** | Beauty e-commerce app — POS, shop sales, staff accounts, virtual try-on & skin report | Flutter · Dart | 🔒 Private |
+| 💳 **BeautySom Payment Admin** | Payments admin dashboard for BeautySom | Flutter · Dart | 🔒 Private |
+| 💬 **mxchat** | Chat app | Flutter · Dart | 🔒 Private |
+| 🤖 **yoolbot** | AI bot | Python | 🔒 Private |
+| 📈 **AI-Trading-Bot** | AI-assisted trading bot | Python | 🔒 Private |
+
+<sub>🔒 Private projects are closed-source — demos available on request.</sub>
 
 ### 🛠️ Tech stack
 <p align="left">
