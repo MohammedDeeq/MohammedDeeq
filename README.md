@@ -11,7 +11,7 @@
 - 📊 Learning Data Science & Machine Learning
 - 💬 Ask me about **Flutter, full-stack apps, AI-assisted development**
 
-### 🌟 Featured app — BeautySom
+### 🌟 Featured apps
 
 <table>
   <tr>
@@ -36,6 +36,29 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="180" align="center">
+      <img src="assets/photo_2026-11-29_20-53-10.jpg" alt="MXCHAT logo" width="160" />
+    </td>
+    <td>
+      <h3>MXCHAT 🤖💬</h3>
+      <b>Multi-model AI chat platform for Android & Web</b> — my second major app.<br><br>
+      🧠 <b>Many AI models in one app</b> — powered by OpenRouter<br>
+      ⚡ <b>Live agent streaming</b> — AG-UI 1.0 protocol (custom Dart client)<br>
+      🕵️ <b>Optional AI agent</b> — DeerFlow 2.0 integration<br>
+      🔐 <b>Auth, database & file uploads</b> — Supabase with Row Level Security<br>
+      📱🌐 <b>One codebase</b> — Android + Web from the same Flutter app<br>
+      🛡️ API keys stay on the server, never in the app<br><br>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" />
+      <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=flat&logo=openai&logoColor=white" />
+      <img src="https://img.shields.io/badge/code-private-lightgrey?style=flat&logo=lock" />
+    </td>
+  </tr>
+</table>
+
 ### 🚀 Projects
 
 | Project | What it does | Stack | Code |
@@ -43,7 +66,7 @@
 | 🔧 **[Mofixtool](https://github.com/MohammedDeeq/mofixtool)** | Phone-shop repair & diagnostics desktop app — device detection, hardware tests, safe firmware flashing, encrypted backups, ticket management | Python · PySide6 · SQLite | 🌍 Open source |
 | 🛍️ **BeautySom** | Beauty e-commerce app — POS, shop sales, staff accounts, virtual try-on & skin report | Flutter · Dart | 🔒 Private |
 | 💳 **BeautySom Payment Admin** | Payments admin dashboard for BeautySom | Flutter · Dart | 🔒 Private |
-| 💬 **mxchat** | Chat app | Flutter · Dart | 🔒 Private |
+| 💬 **MXCHAT** | Multi-model AI chat platform (Android + Web) | Flutter · FastAPI · Supabase | 🔒 Private |
 | 🤖 **yoolbot** | AI bot | Python | 🔒 Private |
 | 📈 **AI-Trading-Bot** | AI-assisted trading bot | Python | 🔒 Private |
 
