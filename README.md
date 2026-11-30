@@ -11,6 +11,31 @@
 - 📊 Learning Data Science & Machine Learning
 - 💬 Ask me about **Flutter, full-stack apps, AI-assisted development**
 
+### 🌟 Featured app — BeautySom
+
+<table>
+  <tr>
+    <td width="180" align="center">
+      <img src="assets/photo_2026-11-29_20-50-48.jpg" alt="BeautySom logo" width="160" />
+    </td>
+    <td>
+      <h3>BeautySom 🛍️</h3>
+      <b>Somali-first beauty e-commerce platform</b> — my biggest project, built end-to-end.<br><br>
+      📱 <b>Customer app</b> — browse, order & track beauty products<br>
+      🧾 <b>POS app</b> — in-shop sales for the store<br>
+      🛠️ <b>Admin</b> — products, orders, staff accounts & <i>Xisaabta</i> (accounting)<br>
+      💳 <b>Payments admin</b> — payment management dashboard<br>
+      💄 <b>Virtual try-on</b> & 🧴 <b>skin report</b><br>
+      ⏱️ Real-time orders & 30-min stock reservation<br><br>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" />
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white" />
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" />
+      <img src="https://img.shields.io/badge/code-private-lightgrey?style=flat&logo=lock" />
+    </td>
+  </tr>
+</table>
+
 ### 🚀 Projects
 
 | Project | What it does | Stack | Code |
