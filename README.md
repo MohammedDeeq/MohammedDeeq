@@ -59,6 +59,30 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="180" align="center">
+      <a href="https://github.com/MohammedDeeq/mofixtool"><img src="assets/mofixtool-logo.svg" alt="Mofixtool logo" width="160" /></a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/MohammedDeeq/mofixtool">Mofixtool</a> 🔧📱</h3>
+      <b>Phone-shop repair & diagnostics desktop app</b> — 100% Python, built for real repair shops.<br><br>
+      🔌 <b>Device detection</b> — ADB / Fastboot / Recovery mode, model, Android version, build<br>
+      🩺 <b>Hardware diagnostics</b> — battery health, storage, Wi-Fi / SIM / signal, audio & mic, fingerprint, touch grid, sensors, cameras<br>
+      🛠️ <b>Software repair</b> — detects bootloops & crashes, builds a fix plan (least-destructive first)<br>
+      💾 <b>Official firmware flashing</b> — firmware library with SHA-256 checks & pre-flight wizard<br>
+      🔐 <b>Encrypted backups</b> — AES-256-GCM per ticket, restore & auto-expiry<br>
+      🧾 <b>Shop management</b> — customers, devices, tickets & printable HTML reports<br>
+      🛡️ <b>Owner-first & safe</b> — consent + proof of ownership before any reset; never bypasses FRP<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat&logo=qt&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" />
+      <img src="https://img.shields.io/badge/ADB-3DDC84?style=flat&logo=android&logoColor=white" />
+      <a href="https://github.com/MohammedDeeq/mofixtool"><img src="https://img.shields.io/badge/code-open%20source-22D3EE?style=flat&logo=github" /></a>
+    </td>
+  </tr>
+</table>
+
 ### 🚀 Projects
 
 | Project | What it does | Stack | Code |
