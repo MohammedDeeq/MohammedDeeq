@@ -13,12 +13,16 @@
 
 ### 🌟 Featured apps
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=EC4899&center=true&vCenter=true&width=560&lines=BeautySom+-+Somali+beauty+e-commerce;MXCHAT+-+380%2B+AI+models%2C+one+app;Mofixtool+-+phone+repair+%26+diagnostics;YoolBot+-+smart-money+copy+trading;AI+Trading+Bot+-+Telegram+crypto+signals" alt="Typing animation" />
+</p>
+
 <table>
   <tr>
-    <td width="180" align="center" valign="top">
-      <img src="assets/photo_2026-11-29_20-50-48.jpg" alt="BeautySom logo" width="160" />
+    <td width="120" align="center" valign="top">
+      <img src="assets/photo_2026-11-29_20-50-48.jpg" alt="BeautySom logo" width="90" />
       <br><br>
-      <img src="assets/photo_2026-11-29_22-01-52.jpg" alt="BeautySom app home screen" width="160" />
+      <img src="assets/photo_2026-11-29_22-01-52.jpg" alt="BeautySom app home screen" width="110" />
       <br><sub>Home screen</sub>
     </td>
     <td valign="top">
@@ -41,10 +45,10 @@
 
 <table>
   <tr>
-    <td width="180" align="center" valign="top">
-      <img src="assets/photo_2026-11-29_20-53-10.jpg" alt="MXCHAT logo" width="160" />
+    <td width="120" align="center" valign="top">
+      <img src="assets/photo_2026-11-29_20-53-10.jpg" alt="MXCHAT logo" width="90" />
       <br><br>
-      <img src="assets/1796022365578_image.png" alt="MXCHAT app chat screen" width="160" />
+      <img src="assets/1796022365578_image.png" alt="MXCHAT app chat screen" width="110" />
       <br><sub>Chat screen</sub>
     </td>
     <td valign="top">
@@ -67,8 +71,8 @@
 
 <table>
   <tr>
-    <td width="180" align="center">
-      <a href="https://github.com/MohammedDeeq/mofixtool"><img src="assets/mofixtool-logo.svg" alt="Mofixtool logo" width="160" /></a>
+    <td width="120" align="center">
+      <a href="https://github.com/MohammedDeeq/mofixtool"><img src="assets/mofixtool-logo.svg" alt="Mofixtool logo" width="90" /></a>
     </td>
     <td>
       <h3><a href="https://github.com/MohammedDeeq/mofixtool">Mofixtool</a> 🔧📱</h3>
@@ -91,8 +95,8 @@
 
 <table>
   <tr>
-    <td width="180" align="center">
-      <img src="assets/yoolbot-logo.svg" alt="YoolBot logo" width="160" />
+    <td width="120" align="center">
+      <img src="assets/yoolbot-logo.svg" alt="YoolBot logo" width="90" />
     </td>
     <td>
       <h3>YoolBot 🤖📈</h3>
@@ -114,8 +118,8 @@
 
 <table>
   <tr>
-    <td width="180" align="center">
-      <img src="assets/aitradingbot-logo.svg" alt="AI Trading Bot logo" width="160" />
+    <td width="120" align="center">
+      <img src="assets/aitradingbot-logo.svg" alt="AI Trading Bot logo" width="90" />
     </td>
     <td>
       <h3>AI Trading Bot 📈✈️</h3>
@@ -134,6 +138,10 @@
 </table>
 
 ### 🚀 Projects
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1200&color=22D3EE&center=true&vCenter=true&width=460&lines=From+idea+to+shipped+product;Mobile+-+Desktop+-+Bots+-+AI" alt="Typing animation" />
+</p>
 
 | Project | What it does | Stack | Code |
 |---|---|---|---|
@@ -161,6 +169,10 @@
 </p>
 
 ### 🤝 Connect with me
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=25D366&center=true&vCenter=true&width=480&lines=Open+to+work+%26+freelance+projects;Let's+build+something+together!" alt="Typing animation" />
+</p>
 <p align="left">
   <a href="https://linkedin.com/in/mohamed-dubbe-664454181"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/MHMQ001"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
