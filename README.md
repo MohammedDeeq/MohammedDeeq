@@ -106,6 +106,27 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="180" align="center">
+      <img src="assets/aitradingbot-logo.svg" alt="AI Trading Bot logo" width="160" />
+    </td>
+    <td>
+      <h3>AI Trading Bot 📈✈️</h3>
+      <b>Telegram crypto-signals bot</b> — scans AI-sector coins and sends ready-to-read reports straight to Telegram.<br><br>
+      🔎 <b>Coin scanner</b> — pulls AI-sector coins with live price & 24h change<br>
+      📊 <b>Technical analysis</b> — RSI (14d), trend & breakout / momentum detection<br>
+      💪 <b>Confidence & risk score</b> — every coin gets a confidence % and a risk level<br>
+      ✈️ <b>Telegram alerts</b> — clean formatted messages with inline buttons<br>
+      ⏰ <b>Fully automated</b> — runs on a schedule with GitHub Actions, no server needed<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat&logo=telegram&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" />
+      <img src="https://img.shields.io/badge/code-private-lightgrey?style=flat&logo=lock" />
+    </td>
+  </tr>
+</table>
+
 ### 🚀 Projects
 
 | Project | What it does | Stack | Code |
@@ -115,7 +136,7 @@
 | 💳 **BeautySom Payment Admin** | Payments admin dashboard for BeautySom | Flutter · Dart | 🔒 Private |
 | 💬 **MXCHAT** | Multi-model AI chat platform (Android + Web) | Flutter · FastAPI · Supabase | 🔒 Private |
 | 🤖 **YoolBot** | Smart-money copy-trading bot with live dashboard & phone app | Python · Supabase | 🔒 Private |
-| 📈 **AI-Trading-Bot** | AI-assisted trading bot | Python | 🔒 Private |
+| 📈 **AI Trading Bot** | Telegram bot that analyzes AI-sector coins (RSI, trend, risk) & sends signals | Python · Telegram · GitHub Actions | 🔒 Private |
 
 <sub>🔒 Private projects are closed-source — demos available on request.</sub>
 
