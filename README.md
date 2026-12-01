@@ -158,6 +158,7 @@
       <img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat&logo=telegram&logoColor=white" />
       <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" />
       <img src="https://img.shields.io/badge/code-private-lightgrey?style=flat&logo=lock" />
+<a href="https://t.me/himilosniper_bot"><img src="https://img.shields.io/badge/Try_it-@himilosniper__bot-26A5E4?style=flat&logo=telegram&logoColor=white" /></a>
     </td>
   </tr>
 </table>
