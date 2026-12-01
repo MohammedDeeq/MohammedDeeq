@@ -106,6 +106,13 @@
   </tr>
 </table>
 
+<p align="center">
+<img src="assets/mofixtool-dashboard.jpg" width="24%" alt="Mofixtool dashboard" />
+<img src="assets/mofixtool-diagnostics.jpg" width="24%" alt="Mofixtool diagnostics" />
+<img src="assets/mofixtool-software-repair.jpg" width="24%" alt="Mofixtool software repair" />
+<img src="assets/mofixtool-firmware.jpg" width="24%" alt="Mofixtool firmware" />
+</p>
+
 <table>
   <tr>
     <td width="120" align="center">
@@ -189,6 +196,8 @@
 <p align="left">
   <a href="https://linkedin.com/in/mohamed-dubbe-664454181"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/MHMQ001"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="https://www.facebook.com/mohammedDubbe"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<a href="https://www.instagram.com/programmer_md"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="https://wa.me/252906144739"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
 
