@@ -43,6 +43,13 @@
   </tr>
 </table>
 
+<p align="center">
+<img src="assets/beautysom-home.jpg" width="24%" alt="BeautySom home" />
+<img src="assets/beautysom-categories.jpg" width="24%" alt="BeautySom categories" />
+<img src="assets/beautysom-ai-skin-expert.jpg" width="24%" alt="BeautySom AI skin expert" />
+<img src="assets/beautysom-saved.jpg" width="24%" alt="BeautySom saved items" />
+</p>
+
 <table>
   <tr>
     <td width="120" align="center" valign="top">
@@ -68,6 +75,12 @@
     </td>
   </tr>
 </table>
+
+<p align="center">
+<img src="assets/mxchat-chat.jpg" width="32%" alt="MXCHAT chat" />
+<img src="assets/mxchat-projects.jpg" width="32%" alt="MXCHAT projects" />
+<img src="assets/mxchat-models.jpg" width="32%" alt="MXCHAT models" />
+</p>
 
 <table>
   <tr>
