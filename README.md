@@ -2,6 +2,10 @@
 <h3 align="center">⚡ Vibe Coding Engineer — I turn ideas into shipped products, fast, with AI as my co-pilot.</h3>
 
 <p align="center">
+<a href="https://mohammeddeeq.github.io"><img src="https://img.shields.io/badge/🌐_Visit_my_portfolio-mohammeddeeq.github.io-A855F7?style=for-the-badge" alt="Visit my portfolio"/></a>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Vibe+Coding+Engineer+%E2%9A%A1;AI-powered+Full-stack+Developer+%F0%9F%A4%96;Flutter+%7C+Dart+%7C+Python+%7C+Web;Building+for+Somalia+%F0%9F%87%B8%F0%9F%87%B4" alt="Typing SVG" />
 </p>
 
@@ -205,6 +209,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=25D366&center=true&vCenter=true&width=480&lines=Open+to+work+%26+freelance+projects;Let's+build+something+together!" alt="Typing animation" />
 </p>
 <p align="left">
+  <a href="https://mohammeddeeq.github.io"><img src="https://img.shields.io/badge/Portfolio-A855F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/mohamed-dubbe-664454181"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/MHMQ001"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 <a href="https://www.facebook.com/mohammedDubbe"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
