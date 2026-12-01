@@ -136,6 +136,11 @@
   </tr>
 </table>
 
+<p align="center">
+<img src="assets/yoolbot-copy-trading.jpg" width="32%" alt="YoolBot copy trading flow" />
+<img src="assets/yoolbot-phone-app.jpg" width="32%" alt="YoolBot phone app" />
+</p>
+
 <table>
   <tr>
     <td width="120" align="center">
@@ -156,6 +161,11 @@
     </td>
   </tr>
 </table>
+
+<p align="center">
+<img src="assets/ai-trading-bot-signals.jpg" width="32%" alt="AI Trading Bot example Telegram report" />
+<img src="assets/ai-trading-bot-automation.jpg" width="32%" alt="AI Trading Bot automation" />
+</p>
 
 ### 🚀 Projects
 
