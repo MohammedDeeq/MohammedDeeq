@@ -18,7 +18,7 @@
 ### 🌟 Featured apps
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=EC4899&center=true&vCenter=true&width=560&lines=BeautySom+-+Somali+beauty+e-commerce;MXCHAT+-+380%2B+AI+models%2C+one+app;Mofixtool+-+phone+repair+%26+diagnostics;YoolBot+-+smart-money+copy+trading;AI+Trading+Bot+-+Telegram+crypto+signals" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=EC4899&center=true&vCenter=true&width=560&lines=BeautySom+-+Somali+beauty+e-commerce;MXCHAT+-+380%2B+AI+models%2C+one+app;Mofixtool+-+phone+repair+%26+diagnostics;YoolBot+-+smart-money+copy+trading;AI+Trading+Bot+-+Telegram+crypto+signals;RaadBit+-+BTC+research+%26+backtesting" alt="Typing animation" />
 </p>
 
 <table>
@@ -172,6 +172,31 @@
 <img src="assets/ai-trading-bot-automation.jpg" width="32%" alt="AI Trading Bot automation" />
 </p>
 
+<table>
+  <tr>
+    <td width="120" align="center" valign="top">
+      <img src="assets/raadbit-logo.svg" alt="RaadBit logo" width="90" />
+    </td>
+    <td valign="top">
+      <h3>RaadBit 🔍₿</h3>
+      <b>BTC/USDT quantitative research & backtesting app</b> — research only, never places trades.<br><br>
+      📊 <b>Live dashboard</b> — price, candlesticks with EMA 20/50/200, RSI & MACD (1W → 1H)<br>
+      🧪 <b>Strategy Lab</b> — 6 documented strategies, fees & slippage, equity/drawdown, walk-forward testing<br>
+      📈 <b>Market analysis</b> — rule-based trend, support/resistance & Fear & Greed Index<br>
+      🤖 <b>AI research assistant</b> — free OpenRouter models, only analyses RaadBit's own data<br>
+      🧾 <b>Reports</b> — immutable snapshots (SHA-256), CSV/PDF export & report comparison<br>
+      📱 <b>Android app</b> — connects to the PC over Wi-Fi with auto-discovery & PIN<br>
+      ✅ <b>184 automated tests</b> — backend + frontend<br><br>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" />
+      <img src="https://img.shields.io/badge/code-private-lightgrey?style=flat&logo=lock" />
+    </td>
+  </tr>
+</table>
+
 ### 🚀 Projects
 
 <p align="center">
@@ -186,6 +211,7 @@
 | 💬 **MXCHAT** | Multi-model AI chat platform (Android + Web) | Flutter · FastAPI · Supabase | 🔒 Private |
 | 🤖 **YoolBot** | Smart-money copy-trading bot with live dashboard & phone app | Python · Supabase | 🔒 Private |
 | 📈 **AI Trading Bot** | Telegram bot that analyzes AI-sector coins (RSI, trend, risk) & sends signals | Python · Telegram · GitHub Actions | 🔒 Private |
+| 🔍 **RaadBit** | BTC/USDT research & backtesting app — 6 strategies, AI assistant, reports | React · TypeScript · FastAPI · Python | 🔒 Private |
 
 <sub>🔒 Private projects are closed-source — demos available on request.</sub>
 
